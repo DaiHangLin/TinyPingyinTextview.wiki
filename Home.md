@@ -1,1 +1,1 @@
-Welcome to the TinyPingyinTextview wiki!
+hello world
